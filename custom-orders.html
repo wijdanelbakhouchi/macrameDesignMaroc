@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Commandes sur mesure | Macrame Design Maroc</title>
+    <meta
+      name="description"
+      content="Demandez une création artisanale sur mesure à Sidi Maarouf, Casablanca : dimensions, couleurs et cadeaux personnalisés."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="./assets/images/brand/logo.png" />
+    <link rel="stylesheet" href="./src/styles/tokens.css" />
+    <link rel="stylesheet" href="./src/styles/base.css" />
+    <link rel="stylesheet" href="./src/styles/components.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container page-hero__inner">
+          <span class="eyebrow">Création artisanale sur commande</span>
+          <h1>Commandes personnalisées</h1>
+          <p>
+            Chaque création Macrame Design Maroc est réalisée à la main après votre commande. Parlez-nous des dimensions, des couleurs ou du cadeau personnalisé que vous imaginez.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container two-col-panel">
+          <aside class="info-card">
+            <div>
+              <span class="eyebrow">Vos envies, notre savoir-faire</span>
+              <h2 class="display-title" style="font-size: 1.75rem; margin-top: 0.6rem;">
+                Créé spécialement pour vous
+              </h2>
+            </div>
+
+            <ul class="editorial-banner__list" style="margin-top: 0;">
+              <li>Une création particulière du catalogue</li>
+              <li>Des dimensions adaptées à un mur, une porte ou une fenêtre</li>
+              <li>Des couleurs et des finitions personnalisées</li>
+              <li>Un décor imaginé pour votre intérieur</li>
+              <li>Un cadeau fait main et personnalisé</li>
+            </ul>
+
+            <div style="border-top: var(--border-hairline); padding-top: 1.1rem;">
+              <h3 style="font-size: 1.15rem; margin-bottom: 0.3rem;">Délais et confirmation</h3>
+              <p style="font-size: var(--text-sm); color: var(--color-mocha);">
+                Aucune création n’est fabriquée en série. Après avoir échangé sur votre demande, nous confirmerons le devis ainsi que les délais de fabrication et de livraison sur WhatsApp.
+              </p>
+            </div>
+
+            <div style="border-top: var(--border-hairline); padding-top: 1.1rem;">
+              <img
+                src="./assets/images/products/big-swing-1.jpg"
+                alt="Bespoke canopy macramé swing in sunlit living room"
+                width="900"
+                height="1200"
+                loading="lazy"
+                style="border-radius: var(--radius-md); border: var(--border-hairline); aspect-ratio: 3/4; object-fit: cover;"
+              />
+            </div>
+          </aside>
+
+          <div class="form-card">
+            <h2 class="display-title" style="font-size: 1.9rem; margin-bottom: 0.4rem;">
+              Parlez-nous de votre projet
+            </h2>
+            <p style="font-size: var(--text-sm); color: var(--color-mocha); margin-bottom: 1.75rem;">
+              Les champs marqués d’un * sont obligatoires. Indiquez les dimensions, les couleurs ou joignez une image.
+            </p>
+
+            <form id="custom-order-form" class="form-grid" novalidate>
+              <div class="form-grid form-grid--2">
+                <div class="field" data-field="customerName">
+                  <label for="co-name">Nom complet *</label>
+                  <input type="text" id="co-name" name="customerName" placeholder="Votre nom complet" required />
+                  <span class="field__error" aria-live="polite"></span>
+                </div>
+
+                <div class="field" data-field="phone">
+                  <label for="co-phone">Numéro WhatsApp *</label>
+                  <input type="tel" id="co-phone" name="phone" placeholder="+212 6 XX XX XX XX" required />
+                  <span class="field__error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="field" data-field="creationType">
+                <label for="co-product">Type de création *</label>
+                <select id="co-product" name="creationType" required>
+                  <option value="">Choisissez un type de création…</option>
+                  <option value="Création du catalogue personnalisée">Création du catalogue personnalisée</option>
+                  <option value="Décoration murale en macramé">Décoration murale en macramé</option>
+                  <option value="Rideau de porte ou de fenêtre">Rideau de porte ou de fenêtre</option>
+                  <option value="Miroir en macramé">Miroir en macramé</option>
+                  <option value="Porte-plante ou accessoire">Porte-plante ou accessoire</option>
+                  <option value="Fauteuil suspendu ou balançoire">Fauteuil suspendu ou balançoire</option>
+                  <option value="Sac fait main">Sac fait main</option>
+                  <option value="Création personnalisée ou cadeau fait main">Création personnalisée ou cadeau fait main</option>
+                </select>
+                <span class="field__error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-grid form-grid--2">
+                <div class="field" data-field="dimensions">
+                  <label for="co-dimensions">Dimensions souhaitées</label>
+                  <input type="text" id="co-dimensions" name="dimensions" placeholder="Ex. 90 cm de largeur sur 120 cm de hauteur" />
+                  <span class="field__error" aria-live="polite"></span>
+                </div>
+
+                <div class="field" data-field="colors">
+                  <label for="co-colors">Couleurs souhaitées</label>
+                  <input type="text" id="co-colors" name="colors" placeholder="Ex. ivoire, vert sauge, terracotta" />
+                  <span class="field__error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="field" data-field="description">
+                <label for="co-description">Détails complémentaires *</label>
+                <textarea
+                  id="co-description"
+                  name="description"
+                  placeholder="Décrivez votre espace, votre idée de cadeau ou les détails souhaités…"
+                  required
+                ></textarea>
+                <span class="field__error" aria-live="polite"></span>
+              </div>
+
+              <div class="field" data-field="referenceImage">
+                <label for="co-image">Image de référence (facultatif)</label>
+                <div class="upload-drop">
+                  <input type="file" id="co-image" name="referenceImage" accept="image/png,image/jpeg,image/webp" />
+                  <span class="field__hint">Facultatif : image JPG, PNG ou WebP de 5 Mo maximum pour montrer votre espace ou votre inspiration.</span>
+                  <div class="upload-preview" id="co-image-preview">
+                    <img id="co-preview-thumb" src="" alt="Aperçu de l’image de référence" />
+                    <div>
+                      <strong id="co-preview-name" style="display:block; font-size: var(--text-xs);"></strong>
+                      <button type="button" id="co-remove-image" class="text-link" style="background:none; border:none; border-bottom:1px solid var(--color-beige); cursor:pointer; padding:0; font-size: var(--text-xs);">
+                        Supprimer l’image
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <span class="field__error" aria-live="polite"></span>
+              </div>
+
+              <div id="custom-order-status" class="form-status" role="status" aria-live="polite"></div>
+
+              <div style="display: flex; flex-wrap: wrap; gap: 0.85rem; align-items: center;">
+                  <button type="submit" id="co-submit-btn" class="btn btn--primary">
+                  Préparer ma demande
+                </button>
+                <a id="co-whatsapp-direct" class="btn btn--secondary" href="https://wa.me/212604920195" target="_blank" rel="noopener noreferrer">
+                  Échanger sur WhatsApp
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <script type="module" src="./src/pages/custom-orders.js"></script>
+  </body>
+</html>

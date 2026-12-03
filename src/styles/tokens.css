@@ -1,0 +1,58 @@
+/* Design Tokens — Macrame Design Maroc */
+
+:root {
+  /* Core Brand Palette */
+  --color-ivory: #f4f0e9;
+  --color-ivory-elevated: #faf7f2;
+  --color-oat: #dcd0c0;
+  --color-oat-soft: #eae2d6;
+  --color-beige: #b6a18a;
+  --color-mocha: #766456;
+  --color-espresso: #302923;
+  --color-espresso-deep: #241e19;
+
+  /* Semantic Status Tones (muted natural) */
+  --color-made-bg: rgba(182, 161, 138, 0.22);
+  --color-error: #8c3f32;
+  --color-error-bg: rgba(140, 63, 50, 0.08);
+  --color-success: #455940;
+  --color-success-bg: rgba(69, 89, 64, 0.1);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.375rem;
+  --text-xl: clamp(1.65rem, 2.5vw, 2.25rem);
+  --text-2xl: clamp(2.1rem, 3.6vw, 3.1rem);
+  --text-hero: clamp(2.5rem, 5.2vw, 4.4rem);
+
+  /* Spacing & Layout */
+  --container-max: 1240px;
+  --container-narrow: 920px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-py: clamp(4rem, 7.5vw, 6.75rem);
+
+  /* Borders & Radii */
+  --border-hairline: 1px solid rgba(182, 161, 138, 0.42);
+  --border-strong: 1px solid rgba(118, 100, 86, 0.45);
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+  --radius-arch: 999px 999px 10px 10px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-soft: 0 14px 36px -18px rgba(48, 41, 35, 0.14);
+  --shadow-card: 0 22px 44px -26px rgba(48, 41, 35, 0.18);
+
+  /* Transitions */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 220ms var(--ease-editorial);
+  --transition-med: 380ms var(--ease-editorial);
+}

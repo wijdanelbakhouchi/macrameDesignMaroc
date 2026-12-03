@@ -1,0 +1,186 @@
+ï»¿<!DOCTYPE html>
+
+<html lang="fr">
+
+  <head>
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Contact | Macrame Design Maroc</title>
+
+    <meta
+
+      name="description"
+
+      content="Contacter Macrame Design Maroc à Sidi Maarouf, Casablanca, par WhatsApp, e-mail, Instagram ou TikTok."
+
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+
+      rel="stylesheet"
+
+    />
+
+    <link rel="icon" type="image/png" href="./assets/images/brand/logo.png" />
+
+    <link rel="stylesheet" href="./src/styles/tokens.css" />
+
+    <link rel="stylesheet" href="./src/styles/base.css" />
+
+    <link rel="stylesheet" href="./src/styles/components.css" />
+
+  </head>
+
+  <body>
+
+    <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+    <header id="site-header" class="site-header"></header>
+
+
+
+    <main id="main-content">
+
+      <section class="page-hero">
+
+        <div class="container page-hero__inner">
+
+          <span class="eyebrow">Sidi Maarouf, Casablanca</span>
+
+          <h1>Contacter l’atelier</h1>
+
+          <p>
+
+            Chaque création Macrame Design Maroc est réalisée à la main après votre commande. Contactez-nous pour parler de personnalisation, des délais et de la livraison.
+
+          </p>
+
+        </div>
+
+      </section>
+
+
+
+      <section class="section">
+
+        <div class="container two-col-panel">
+
+          <aside class="info-card" id="contact-info-card"></aside>
+
+
+
+          <div class="form-card">
+
+            <h2 class="display-title" style="font-size: 1.9rem; margin-bottom: 0.4rem;">
+
+              Écrivez-nous
+
+            </h2>
+
+            <p style="font-size: var(--text-sm); color: var(--color-mocha); margin-bottom: 1.75rem;">
+
+              Nous vous répondons depuis notre atelier à Sidi Maarouf, Casablanca.
+
+            </p>
+
+
+
+            <form id="contact-form" class="form-grid" novalidate>
+
+              <div class="form-grid form-grid--2">
+
+                <div class="field" data-field="name">
+
+                  <label for="ct-name">Votre nom *</label>
+
+                  <input type="text" id="ct-name" name="name" placeholder="Nom complet" required />
+
+                  <span class="field__error" aria-live="polite"></span>
+
+                </div>
+
+
+
+                <div class="field" data-field="email">
+
+                  <label for="ct-email">Adresse e-mail *</label>
+
+                  <input type="email" id="ct-email" name="email" placeholder="vous@exemple.ma" required />
+
+                  <span class="field__error" aria-live="polite"></span>
+
+                </div>
+
+              </div>
+
+
+
+              <div class="field" data-field="subject">
+
+                <label for="ct-subject">Objet *</label>
+
+                <input type="text" id="ct-subject" name="subject" placeholder="Question sur une création, les délais ou la livraison" required />
+
+                <span class="field__error" aria-live="polite"></span>
+
+              </div>
+
+
+
+              <div class="field" data-field="message">
+
+                <label for="ct-message">Votre message *</label>
+
+                <textarea id="ct-message" name="message" placeholder="Comment pouvons-nous vous aider ?" required></textarea>
+
+                <span class="field__error" aria-live="polite"></span>
+
+              </div>
+
+
+
+              <div id="contact-form-status" class="form-status" role="status" aria-live="polite"></div>
+
+
+
+              <div style="display: flex; flex-wrap: wrap; gap: 0.85rem; align-items: center;">
+
+                <button type="submit" id="ct-submit-btn" class="btn btn--primary">Préparer le message</button>
+
+                <a id="ct-whatsapp-btn" class="btn btn--secondary" href="https://wa.me/212604920195" target="_blank" rel="noopener noreferrer">
+
+                  Écrire sur WhatsApp
+
+                </a>
+
+              </div>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </section>
+
+    </main>
+
+
+
+    <footer id="site-footer" class="site-footer"></footer>
+
+    <script type="module" src="./src/pages/contact.js"></script>
+
+  </body>
+
+</html>
+

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Création artisanale | Macrame Design Maroc</title>
+    <meta
+      name="description"
+      content="Découvrez les matières et options de personnalisation, puis contactez-nous sur WhatsApp."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="./assets/images/brand/logo.png" />
+    <link rel="stylesheet" href="./src/styles/tokens.css" />
+    <link rel="stylesheet" href="./src/styles/base.css" />
+    <link rel="stylesheet" href="./src/styles/components.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content">
+      <section class="section" style="padding-top: clamp(2rem, 4vw, 3.25rem);">
+        <div class="container">
+          <nav class="breadcrumbs" id="product-breadcrumbs" aria-label="Breadcrumb">
+            <a href="./index.html">Accueil</a>
+            <span aria-hidden="true">/</span>
+            <a href="./shop.html">Nos créations</a>
+          </nav>
+
+          <div id="product-detail-container"></div>
+        </div>
+      </section>
+
+      <section class="section section--oat" aria-labelledby="related-heading">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-header__titles">
+              <span class="eyebrow">À découvrir aussi</span>
+              <h2 id="related-heading">D’autres créations artisanales</h2>
+            </div>
+            <a class="text-link" href="./shop.html">Retour au catalogue →</a>
+          </div>
+          <div id="related-products-grid" class="product-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <script type="module" src="./src/pages/product.js"></script>
+  </body>
+</html>

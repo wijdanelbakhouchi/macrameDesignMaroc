@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nos créations | Macrame Design Maroc</title>
+    <meta
+      name="description"
+      content="Découvrez les créations en macramé réalisées sur commande à Casablanca : décoration murale, accessoires, sacs, miroirs, rideaux et cadeaux personnalisés."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="./assets/images/brand/logo.png" />
+    <link rel="stylesheet" href="./src/styles/tokens.css" />
+    <link rel="stylesheet" href="./src/styles/base.css" />
+    <link rel="stylesheet" href="./src/styles/components.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container page-hero__inner">
+          <span class="eyebrow">Créations réalisées sur commande</span>
+          <h1>Nos créations artisanales en macramé</h1>
+          <p>
+            Chaque création Macrame Design Maroc est réalisée à la main après votre commande. Les délais de fabrication et de livraison sont confirmés avec vous lors de la commande.
+          </p>
+          <div class="sample-notice" style="margin-top: 1.15rem;">
+            <span class="badge badge--sample">Catalogue exemple</span>
+            <span>Créations exemples et prix indicatifs en MAD, en attendant le catalogue définitif.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="shop-toolbar">
+            <div class="filter-pills" id="category-filters" role="group" aria-label="Filtrer les créations by category"></div>
+
+            <div class="shop-controls">
+              <label for="sort-filter" style="position:absolute;left:-9999px;">Trier les créations</label>
+              <select id="sort-filter" aria-label="Trier les créations">
+                <option value="featured">Sélection</option>
+                <option value="price-asc">Prix croissant</option>
+                <option value="price-desc">Prix décroissant</option>
+              </select>
+
+              <span id="shop-result-count" class="shop-count" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div id="shop-products-grid" class="product-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <script type="module" src="./src/pages/shop.js"></script>
+  </body>
+</html>
